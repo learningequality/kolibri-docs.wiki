@@ -1,9 +1,6 @@
-.. _quick:
 
 Quick start to contribute to Kolibri-docs
 #########################################
-
-.. _faq_docs:
 
 First of all, thank you for your interest in contributing to our user documentation!
 Your contribution is important to us. Kolibri's mission and vision thrive to continue reaching people from all parts of the world, providing access to educational resources, and with your contribution, we make this possible.
