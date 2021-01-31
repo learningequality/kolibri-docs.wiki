@@ -22,9 +22,12 @@ Install Git client
 ^^^^^^^^^^^^^^^^^^
 Git installs are different from system to system. Depending on your operating system, follow these steps:
 
-* For *Linux*, open a terminal and run ` sudo apt-get install git `.
+* For *Linux*, open a terminal and run
+.. code-block:: 
 
-* For *Windows*, download **Git for Windows installer** or run ` git-scm ` from the command prompt.
+  sudo apt-get install git
+
+* For *Windows*, download **Git for Windows installer** or run ``git-scm`` from the command prompt.
 * For *macOS*, download **Git for macOS installer**.
 
 .. note::  You can double-check if git installation was successfully running the command git version in a terminal.
@@ -51,7 +54,7 @@ Replace "youremail@email.com" with your email address and press enter.
   Enter same passphrase again: #Enter your passphrase again
 
 
-#.  Run the ssh-agent with the command `eval "$(ssh-agent -s)`.
+#.  Run the ssh-agent with the command ``eval "$(ssh-agent -s)``.
 You will obtain the PID  to activate the SSH key running the command:
 
 .. code-block :: bash
@@ -73,7 +76,13 @@ This is especially helpful at the time you will submit a pull request.
 
 Clone kolibri-docs repository
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-#. In a terminal, run `git clone git@github.com:$USERNAME/Kolibri-docs.git`
+#. In a terminal, run:
+ 
+.. code-block ::
+
+  git clone git@github.com:$USERNAME/Kolibri-docs.git
+
+
 Replace "git@github.com:$USERNAME with your email address and your GitHub username.
 
 #. Access Kolibri-docs directory and set it to be remote:
@@ -86,11 +95,13 @@ Replace "git@github.com:$USERNAME with your email address and your GitHub userna
 #. Check for upstream updates:
 
 .. code-block :: bash
+
   git fetch --all
 
 Checkout development branch:
 
 .. code-block :: bash
+
   git checkout develop
 
 
@@ -114,7 +125,8 @@ The following steps show you how to create a virtual environment in *virtualenv*
 
 Pipx allows you to configure and run python applications in isolated environments.
 
-.. info::  Do check that you are using the latest version of python before installing pipx. If you don't, please upgrade.
+.. info:: 
+  Do check that you are using the latest version of python before installing pipx. If you don't, please upgrade.
 
 #. Access the repository directory and install virtualenvwrapper:
 
@@ -132,20 +144,21 @@ Create a virtual environment
 
 .. code-block :: bash
 
-  virtualenv -p python3 kolibri-docs
-# kolibri-docs is the name of your virtual environment.
+  virtualenv -p python3 kolibri-docs #kolibri-docs is the name of your virtual environment
 
 Once it completes creating the virtual environment, you will see the message *created virtual environment CPython3.6.9.final.0-64 in 6327ms* and the pathname where the virtual environment dependencies are.
 
-#. Run the command ` source kolibri-docs/bin/activate `  to activate the repository environment. You will notice when your virtual environment is active because its name (The one set on step 1) will show up in parenthesis at the beginning of your user session.
+#.  Run the command ``source kolibri-docs/bin/activate`` to activate the repository environment. You will notice when your virtual environment is active because its name (The one set on step 1) will show up in parenthesis at the beginning of your user session.
 
-To deactivate the virtual environment, run ` source kolibri-docs/bin/deactivate ` .
+To deactivate the virtual environment, run ``source kolibri-docs/bin/deactivate``.
 
 
 Install project dependencies
-Run ` virtualenv install r- requirements.txt ` to install Kolibri-docs project dependencies.
 
-.. note::  Make sure you are in the project directory and that the virtual environment is active; otherwise, changes will not take effect.
+Run ``virtualenv install r- requirements.txt`` to install Kolibri-docs project dependencies.
+
+.. tip::  
+  Make sure you are in the project directory and that the virtual environment is active; otherwise, changes will not take effect.
 
 Make your first contribution
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
@@ -165,7 +178,7 @@ You can also run a build for even faster editing with the command:
   cd kolibri-docs
   sphinx-autobuild docs docs/_build/html
 
-#.  Open your docs build in a web browser at ` http://127.0.0.1:8000 `
+#.  Open your docs build in a web browser at `<http://127.0.0.1:8000/>`_
 
 Submit a pull request
 To bring all your changes to your repository, you should:
