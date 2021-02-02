@@ -16,6 +16,7 @@ You need to configure a few things before start off contributing to our user doc
 Sign up and configure your GitHub account
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 You need to create a `GitHub account <https://github.com/join?ref_cta=Sign+up&ref_loc=header+logged+out&ref_page=%2F&source=header-home/>`_ to access the Kolibri-docs repository.
+
 Now, it is time to install Git to have the repository cloned to your computer.
 
 Install Git client
@@ -23,54 +24,54 @@ Install Git client
 Git installs are different from system to system. Depending on your operating system, follow these steps:
 
 * For *Linux*, open a terminal and run
-.. code-block:: 
+  .. code-block:: 
 
-  sudo apt-get install git
+    sudo apt-get install git
 
 * For *Windows*, download **Git for Windows installer** or run ``git-scm`` from the command prompt.
 * For *macOS*, download **Git for macOS installer**.
 
-.. note::  You can double-check if git installation was successfully running the command git version in a terminal.
-                        
+  .. note::  
+     You can double-check if git installation was successfully running the command git version in a terminal.
                         
 You need to sync it to access Kolibri repositories from GitHub. To do this, you will configure a secure login using an SSH key. Similar to the Git installation steps above, the process to set up an RSA profile and configure the SSH key can be different. To configure them, follow these steps:
 
-#.  Open a Terminal and run:
+#. Open a Terminal and run:
 
-.. code-block:: bash
+   .. code-block:: bash
 
-  ssh-keygen -t ed25519 -C "youremail@example.com"
+     ssh-keygen -t ed25519 -C "youremail@example.com"
 
-Replace "youremail@email.com" with your email address and press enter.
+   Replace "youremail@email.com" with your email address and press enter.
+
+#. You will get a prompt to enter a file to save your key. Locate the pathname where your profile is stored, for example, */home/userid/.ssh/id_xxxxxxx* and press enter.
+
+#. You will get another prompt to enter your passphrase twice:
+
+   .. code-block:: bash
+
+      Enter passphrase (empty for no passphrase): #Enter your passphrase
+      Enter same passphrase again: #Enter your passphrase again
 
 
-#.  You will get a prompt to enter a file to save your key. Locate the pathname where your profile is stored, for example, */home/userid/.ssh/id_xxxxxxx* and press enter.
+#. Run the ssh-agent with the command ``eval "$(ssh-agent -s)``.
+   You will obtain the PID  to activate the SSH key running the command:
 
-#.  You will get another prompt to enter your passphrase twice:
+   .. code-block:: bash
 
-.. code-block :: bash
+      ssh-add ~/.ssh/id_xxxxxxx. 
 
-  Enter passphrase (empty for no passphrase): #Enter your passphrase
-  Enter same passphrase again: #Enter your passphrase again
+   Press enter to save changes.
 
+#. Go to your Github account settings, and select SSH and GPG keys.
 
-#.  Run the ssh-agent with the command ``eval "$(ssh-agent -s)``.
-You will obtain the PID  to activate the SSH key running the command:
-
-.. code-block :: bash
-
-  ssh-add ~/.ssh/id_xxxxxxx. 
-
-Press enter to save changes.
-
-#.  Go to your Github account settings, and select SSH and GPG keys.
-
-#.  Click New SSH Key. Copy and Paste the SSH key from the Terminal and save changes.
+#. Click New SSH Key. Copy and Paste the SSH key from the Terminal and save changes.
 
 
 Fork kolibri-docs repository
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 Go to the `learning equality/kolibri-docs <https://github.com/learningequality/kolibri-docs/>`_ repo and select the *fork* option to own a copy in your project repositories.
+
 This is especially helpful at the time you will submit a pull request.
 
 
@@ -78,31 +79,33 @@ Clone kolibri-docs repository
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 #. In a terminal, run:
  
-.. code-block ::
+   .. code-block ::
 
-  git clone git@github.com:$USERNAME/Kolibri-docs.git
+     git clone git@github.com:$USERNAME/Kolibri-docs.git
 
 
-Replace "git@github.com:$USERNAME with your email address and your GitHub username.
+   Replace "git@github.com:$USERNAME with your email address and your GitHub username.
 
 #. Access Kolibri-docs directory and set it to be remote:
 
-.. code-block :: bash
+   .. code-block:: bash
 
-  cd kolibri-docs
-  git remote add upstream git@github.com:learningequality/kolibri-docs.git
+     cd kolibri-docs
+     git remote add upstream git@github.com:learningequality/kolibri-docs.git
 
 #. Check for upstream updates:
 
-.. code-block :: bash
+   .. code-block:: bash
 
-  git fetch --all
+     git fetch --all
 
-Checkout development branch:
+   **AND**
 
-.. code-block :: bash
+   Checkout development branch:
 
-  git checkout develop
+   .. code-block:: bash
+
+      git checkout develop
 
 
 Set up a virtual environment
@@ -119,41 +122,44 @@ The following steps show you how to create a virtual environment in *virtualenv*
 
 #. Download virtualenv running through *pipx*
 
-.. code-block :: bash
+   .. code-block:: bash
 
-  pipx install virtualenv    
+     pipx install virtualenv    
 
-Pipx allows you to configure and run python applications in isolated environments.
+   Pipx allows you to configure and run python applications in isolated environments.
 
-.. info:: 
-  Do check that you are using the latest version of python before installing pipx. If you don't, please upgrade.
+   .. info:: 
+     Do check that you are using the latest version of python before installing pipx. If you don't, please upgrade.
 
 #. Access the repository directory and install virtualenvwrapper:
 
-.. code-block :: bash
+   .. code-block :: bash
 
-  cd kolibri-docs
-  pipx install virtualenvwrapper
+     cd kolibri-docs
+     pipx install virtualenvwrapper
 
-.. note::  You can restart your computer and test changes if they do not reflect immediately.
+   .. note::  
+
+     You can restart your computer and test changes if they do not reflect immediately.
 
 
 Create a virtual environment
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 #. Access the repository directory and run the command:
 
-.. code-block :: bash
+   .. code-block :: bash
 
-  virtualenv -p python3 kolibri-docs #kolibri-docs is the name of your virtual environment
+     virtualenv -p python3 kolibri-docs #kolibri-docs is the name of your virtual environment
 
-Once it completes creating the virtual environment, you will see the message *created virtual environment CPython3.6.9.final.0-64 in 6327ms* and the pathname where the virtual environment dependencies are.
+   Once it completes creating the virtual environment, you will see the message *created virtual environment CPython3.6.9.final.0-64 in 6327ms* and the pathname where the virtual environment dependencies are.
 
 #.  Run the command ``source kolibri-docs/bin/activate`` to activate the repository environment. You will notice when your virtual environment is active because its name (The one set on step 1) will show up in parenthesis at the beginning of your user session.
 
-To deactivate the virtual environment, run ``source kolibri-docs/bin/deactivate``.
+    To deactivate the virtual environment, run ``source kolibri-docs/bin/deactivate``.
 
 
 Install project dependencies
+----------------------------
 
 Run ``virtualenv install r- requirements.txt`` to install Kolibri-docs project dependencies.
 
@@ -165,41 +171,44 @@ Make your first contribution
 It is time to build some docs!
 
 #.  Look on the kolibri-docs directory for a document you would like to contribute.
+
 #.  Edit the .rst file of your liking. Save changes and run:
 
-.. code-block:: bash
+    .. code-block:: bash
 
-  make docs
+       make docs
 
-You can also run a build for even faster editing with the command:
+    **OR**
 
-.. code-block:: bash
+    You can also run a build for even faster editing with the command:
 
-  cd kolibri-docs
-  sphinx-autobuild docs docs/_build/html
+    .. code-block:: bash
+
+      cd kolibri-docs
+      sphinx-autobuild docs docs/_build/html
 
 #.  Open your docs build in a web browser at `<http://127.0.0.1:8000/>`_
 
 Submit a pull request
+---------------------
 To bring all your changes to your repository, you should:
 
 #.  Open a terminal, and create your working branch. A branch is a copy of the kolibri-docs where you will add your updates without affecting the most recent stable version. Run:
 
-.. code-block:: bash
+    .. code-block:: bash
 
-  git checkout kolibri-docs/develop
-  git checkout -b my-branch #Name of your working branch
+       git checkout kolibri-docs/develop
+       git checkout -b my-branch #Name of your working branch
 
 
 #.  Sync up your document changes and commit them. Once you are sure of your commits, push your changes to your fork in Github:
 
-.. code-block :: bash
+    .. code-block :: bash
 
-  git push origin my-branch
+       git push origin my-branch
 
 
 #.  Go to Github and file your pull request.
 
+
 **Congratulations!, you have completed your first of the many contributions to kolibri-docs.**
-
-
