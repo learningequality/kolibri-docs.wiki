@@ -6,19 +6,24 @@ Our user documentation is hosted in the Kolibri-docs repository on Github. Also,
 
 The following set of instructions will set you up to start contributing to our docs today!
 
+
 Getting started
 ===============
 
 You need to configure a few things before start off contributing to our user docs:
 
+
 Sign up and configure your GitHub account
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
 You need to create a `GitHub account <https://github.com/join?ref_cta=Sign+up&ref_loc=header+logged+out&ref_page=%2F&source=header-home/>`_ to access the Kolibri-docs repository.
 
 Now, it is time to install Git to have the repository cloned to your computer.
 
+
 Install Git client
 ^^^^^^^^^^^^^^^^^^
+
 Git installs are different from system to system. Depending on your operating system, follow these steps:
 
 * For *Linux*, open a terminal and run
@@ -69,6 +74,7 @@ You need to sync it to access Kolibri repositories from GitHub. To do this, you 
 
 Fork kolibri-docs repository
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
 Go to the `learning equality/kolibri-docs <https://github.com/learningequality/kolibri-docs/>`_ repo and select the *fork* option to own a copy in your project repositories.
 
 This is especially helpful at the time you will submit a pull request.
@@ -76,6 +82,7 @@ This is especially helpful at the time you will submit a pull request.
 
 Clone kolibri-docs repository
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
 #. In a terminal, run:
  
    .. code-block ::
@@ -109,6 +116,7 @@ Clone kolibri-docs repository
 
 Set up a virtual environment
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
 You need to set up a virtual environment to work on the kolibri-docs project. A virtual environment is a workspace where you can isolate different python projects without compromising your local configuration.
 There are different virtual environments that you can choose from; nonetheless, to edit and build docs, we highly recommend using *virtualenv*.
 
@@ -134,13 +142,12 @@ The following steps show you how to create a virtual environment in *virtualenv*
      cd kolibri-docs
      pipx install virtualenvwrapper
 
-   .. note::  
-
-     You can restart your computer and test changes if they do not reflect immediately.
+   **Note**: You can restart your computer and test changes if they do not reflect immediately.
 
 
 Create a virtual environment
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
 #. Access the repository directory and run the command:
 
    .. code-block :: bash
@@ -160,6 +167,7 @@ Install project dependencies
 Run ``virtualenv install r- requirements.txt`` to install Kolibri-docs project dependencies.
 
 **Tip**: Make sure you are in the project directory and that the virtual environment is active; otherwise, changes will not take effect.
+
 
 Make your first contribution
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
@@ -187,6 +195,7 @@ It is time to build some docs!
 
 Submit a pull request
 ---------------------
+
 To bring all your changes to your repository, you should:
 
 #.  Open a terminal, and create your working branch. A branch is a copy of the kolibri-docs where you will add your updates without affecting the most recent stable version. Run:
@@ -205,6 +214,8 @@ To bring all your changes to your repository, you should:
 
 
 #.  Go to Github and file your pull request.
+
+
 
 
 **Congratulations!, you have completed your first of the many contributions to kolibri-docs.**
