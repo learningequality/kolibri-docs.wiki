@@ -1,6 +1,4 @@
 
-Quick start to contribute to Kolibri-docs
-#########################################
 
 First of all, thank you for your interest in contributing to our user documentation!
 Your contribution is important to us. Kolibri's mission and vision thrive to continue reaching people from all parts of the world, providing access to educational resources, and with your contribution, we make this possible.
@@ -24,6 +22,7 @@ Install Git client
 Git installs are different from system to system. Depending on your operating system, follow these steps:
 
 * For *Linux*, open a terminal and run
+
   .. code-block:: 
 
     sudo apt-get install git
@@ -31,8 +30,8 @@ Git installs are different from system to system. Depending on your operating sy
 * For *Windows*, download **Git for Windows installer** or run ``git-scm`` from the command prompt.
 * For *macOS*, download **Git for macOS installer**.
 
-  .. note::  
-     You can double-check if git installation was successfully running the command git version in a terminal.
+
+  **Note**: You can double-check if git installation was successfully running the command git version in a terminal.
                         
 You need to sync it to access Kolibri repositories from GitHub. To do this, you will configure a secure login using an SSH key. Similar to the Git installation steps above, the process to set up an RSA profile and configure the SSH key can be different. To configure them, follow these steps:
 
@@ -113,7 +112,7 @@ Set up a virtual environment
 You need to set up a virtual environment to work on the kolibri-docs project. A virtual environment is a workspace where you can isolate different python projects without compromising your local configuration.
 There are different virtual environments that you can choose from; nonetheless, to edit and build docs, we highly recommend using *virtualenv*.
 
-.. note::
+**Note**:
   * You should ensure that you have python and pip installed on your computer before setting up a virtual environment.
   * Be sure you are running the latest python version and check that pip is built-in with your python version before installing it as it can cause conflicts when you run pip in your virtual environment.
 
@@ -126,10 +125,7 @@ The following steps show you how to create a virtual environment in *virtualenv*
 
      pipx install virtualenv    
 
-   Pipx allows you to configure and run python applications in isolated environments.
-
-   .. info:: 
-     Do check that you are using the latest version of python before installing pipx. If you don't, please upgrade.
+   Pipx allows you to configure and run python applications in isolated environments. Do check that you are using the latest version of python before installing pipx. If you don't, please upgrade.
 
 #. Access the repository directory and install virtualenvwrapper:
 
@@ -163,11 +159,11 @@ Install project dependencies
 
 Run ``virtualenv install r- requirements.txt`` to install Kolibri-docs project dependencies.
 
-.. tip::  
-  Make sure you are in the project directory and that the virtual environment is active; otherwise, changes will not take effect.
+**Tip**: Make sure you are in the project directory and that the virtual environment is active; otherwise, changes will not take effect.
 
 Make your first contribution
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
 It is time to build some docs!
 
 #.  Look on the kolibri-docs directory for a document you would like to contribute.
