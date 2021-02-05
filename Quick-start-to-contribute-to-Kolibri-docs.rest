@@ -127,7 +127,7 @@ There are different virtual environments that you can choose from; nonetheless, 
 
 The following steps show you how to create a virtual environment in *virtualenv* :
 
-#. Download virtualenv running through *pipx*
+#. Download virtualenv through *pipx*
 
    .. code-block:: bash
 
