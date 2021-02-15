@@ -4,9 +4,10 @@ First of all, thank you for your interest in contributing to our user documentat
 Your contribution is important to us. Kolibri's mission and vision thrive to continue reaching people from all parts of the world, providing access to educational resources, and with your contribution, we make this possible.
 Our user documentation is hosted in the Kolibri-docs repository on Github. Also, you are always welcomed to contribute to our `Kolibri studio <https://github.com/learningequality/studio-docs/>`_ and `developer documentation <https://github.com/learningequality/kolibri/>`_ .
 
+
 The following set of instructions will set you up to start contributing to our docs today!
 
-
+===============
 Getting started
 ===============
 
@@ -54,8 +55,10 @@ You need to sync it to access Kolibri repositories from GitHub. To do this, you 
 
    .. code-block:: bash
 
-      Enter passphrase (empty for no passphrase): #Enter your passphrase
-      Enter same passphrase again: #Enter your passphrase again
+      Enter passphrase (empty for no passphrase): 
+      #Enter your passphrase
+      Enter the same passphrase again: 
+      #Enter your passphrase again
 
 
 #. Run the ssh-agent with the command ``eval "$(ssh-agent -s)``.
@@ -76,6 +79,12 @@ Fork kolibri-docs repository
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
 Go to the `learning equality/kolibri-docs <https://github.com/learningequality/kolibri-docs/>`_ repo and select the *fork* option to own a copy in your project repositories.
+
+
+.. image :: https://user-images.githubusercontent.com/66841569/107898804-b3184380-6f0a-11eb-8176-ff3e84dbcbb5.gif
+   :width: 400
+
+
 
 This is especially helpful at the time you will submit a pull request.
 
@@ -152,11 +161,16 @@ Create a virtual environment
 
    .. code-block :: bash
 
-     virtualenv -p python3 kolibri-docs #kolibri-docs is the name of your virtual environment
+     virtualenv -p python3 kolibri-docs 
+     #kolibri-docs is the name of your virtual environment
 
    Once it completes creating the virtual environment, you will see the message *created virtual environment CPython3.6.9.final.0-64 in 6327ms* and the pathname where the virtual environment dependencies are.
 
 #.  Run the command ``source kolibri-docs/bin/activate`` to activate the repository environment. You will notice when your virtual environment is active because its name (The one set on step 1) will show up in parenthesis at the beginning of your user session.
+
+    .. image :: https://user-images.githubusercontent.com/66841569/107894146-a7be1b80-6efc-11eb-8afd-7fe37a71e430.gif
+      :width: 400
+
 
     To deactivate the virtual environment, run ``source kolibri-docs/bin/deactivate``.
 
@@ -203,7 +217,8 @@ To bring all your changes to your repository, you should:
     .. code-block:: bash
 
        git checkout kolibri-docs/develop
-       git checkout -b my-branch #Name of your working branch
+       git checkout -b my-branch 
+       #Name of your working branch
 
 
 #.  Sync up your document changes and commit them. Once you are sure of your commits, push your changes to your fork in Github:
@@ -216,6 +231,10 @@ To bring all your changes to your repository, you should:
 #.  Go to Github and file your pull request.
 
 
-
-
 **Congratulations!, you have completed your first of the many contributions to kolibri-docs.**
+
+
+Happy writing!
+
+
+    .. image :: https://user-images.githubusercontent.com/66841569/107900463-13a97f80-6f0f-11eb-8b98-15746718f8ed.png
