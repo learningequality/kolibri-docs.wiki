@@ -1,5 +1,6 @@
 
 
+
 First of all, thank you for your interest in contributing to our user documentation!
 Your contribution is important to us. Kolibri's mission and vision thrive to continue reaching people from all parts of the world, providing access to educational resources, and with your contribution, we make this possible.
 Our user documentation is hosted in the Kolibri-docs repository on Github. Also, you are always welcomed to contribute to our `Kolibri studio <https://github.com/learningequality/studio-docs/>`_ and `developer documentation <https://github.com/learningequality/kolibri/>`_ .
@@ -33,11 +34,12 @@ Git installs are different from system to system. Depending on your operating sy
 
     sudo apt-get install git
 
-* For *Windows*, download **Git for Windows installer** or run ``git-scm`` from the command prompt.
-* For *macOS*, download **Git for macOS installer**.
+* For *Windows*, `download Git for Windows installer <https://git-scm.com/download/win/>`_ or run ``git-scm`` from the command prompt.
+* For *macOS*, `download Git for macOS installer <https://git-scm.com/download/mac/>`_
 
 
-  **Note**: You can double-check if git installation was successfully running the command git version in a terminal.
+  **Note**: You can double-check if git installation was successfully running the command ``git version`` in a terminal.
+
                         
 You need to sync it to access Kolibri repositories from GitHub. To do this, you will configure a secure login using an SSH key. Similar to the Git installation steps above, the process to set up an RSA profile and configure the SSH key can be different. To configure them, follow these steps:
 
@@ -221,12 +223,17 @@ To bring all your changes to your repository, you should:
        #Name of your working branch
 
 
-#.  Sync up your document changes and commit them. Once you are sure of your commits, push your changes to your fork in Github:
+#.  Sync up your document changes and commit them. 
+
+    .. code-block :: bash
+
+       git commit -m "My first contribution"
+
+#.  Once you are sure of your commits, push your changes to your fork in Github:
 
     .. code-block :: bash
 
        git push origin my-branch
-
 
 #.  Go to Github and file your pull request.
 
