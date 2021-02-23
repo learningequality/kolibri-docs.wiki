@@ -3,7 +3,7 @@
 
 First of all, thank you for your interest in contributing to our user documentation!
 Your contribution is important to us. Kolibri's mission and vision thrive to continue reaching people from all parts of the world, providing access to educational resources, and with your contribution, we make this possible.
-Our user documentation is hosted in the Kolibri-docs repository on Github. Also, you are always welcomed to contribute to our `Kolibri studio <https://github.com/learningequality/studio-docs/>`_ and `developer documentation <https://github.com/learningequality/kolibri/>`_ .
+Our user documentation is hosted in the `Kolibri-docs repository <https://github.com/learningequality/kolibri-docs/>`_ on Github. Also, you are always welcomed to contribute to our `Kolibri studio <https://github.com/learningequality/studio-docs/>`_ and `developer documentation <https://github.com/learningequality/kolibri/>`_ .
 
 
 The following set of instructions will set you up to start contributing to our docs today!
@@ -40,14 +40,18 @@ Git installs are different from system to system. Depending on your operating sy
 
   **Note**: You can double-check if git installation was successfully running the command ``git version`` in a terminal.
 
+Configure an SSH key
+---------------------
                         
-You need to sync it to access Kolibri repositories from GitHub. To do this, you will configure a secure login using an SSH key. Similar to the Git installation steps above, the process to set up an RSA profile and configure the SSH key can be different. To configure them, follow these steps:
+Great! You have installed Git on your computer. Now, it is time to set a secure login that will sync your Git and GitHub accesses to Kolibri public repositories. This secure login will allow you to commit and push your changes to your working branch without having to authenticate yourself over and over. 
+
+To gain access, you have to configure an SSH key. Similar to the Git installation steps above, the process to set up an RSA profile and configure the SSH key can be different. To configure them, follow these steps:
 
 #. Open a Terminal and run:
 
    .. code-block:: bash
 
-     ssh-keygen -t ed25519 -C "youremail@example.com"
+     ssh-keygen -t rsa -b 4096 -C "youremail@example.com"
 
    Replace "youremail@email.com" with your email address and press enter.
 
@@ -75,7 +79,8 @@ You need to sync it to access Kolibri repositories from GitHub. To do this, you 
 #. Go to your Github account settings, and select SSH and GPG keys.
 
 #. Click New SSH Key. Copy and Paste the SSH key from the Terminal and save changes.
-
+   
+   .. image :: https://user-images.githubusercontent.com/66841569/108917917-80eb9d80-75fe-11eb-8746-4a87b35b4445.png
 
 Fork kolibri-docs repository
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
@@ -236,12 +241,14 @@ To bring all your changes to your repository, you should:
        git push origin my-branch
 
 #.  Go to Github and file your pull request.
+   
+    .. image :: https://user-images.githubusercontent.com/66841569/108917820-5994d080-75fe-11eb-82db-10ed1dd11698.png
 
 
 **Congratulations!, you have completed your first of the many contributions to kolibri-docs.**
 
 
 Happy writing!
-
+==============
 
     .. image :: https://user-images.githubusercontent.com/66841569/107900463-13a97f80-6f0f-11eb-8b98-15746718f8ed.png
