@@ -76,9 +76,9 @@ To gain access, you have to configure an SSH key. Similar to the Git installatio
 
    Press enter to save changes.
 
-#. Go to your Github account settings, and select SSH and GPG keys.
+#. Go to your Github account settings, and select **SSH and GPG keys** .
 
-#. Click New SSH Key. Copy and Paste the SSH key from the Terminal and save changes.
+#. Click **New SSH Key** . Copy and Paste the SSH key from the Terminal and save changes.
    
    .. image :: https://user-images.githubusercontent.com/66841569/108917917-80eb9d80-75fe-11eb-8746-4a87b35b4445.png
 
@@ -245,7 +245,9 @@ To bring all your changes to your repository, you should:
     .. image :: https://user-images.githubusercontent.com/66841569/108917820-5994d080-75fe-11eb-82db-10ed1dd11698.png
 
 
+
 **Congratulations!, you have completed your first of the many contributions to kolibri-docs.**
+
 
 
 Happy writing!
