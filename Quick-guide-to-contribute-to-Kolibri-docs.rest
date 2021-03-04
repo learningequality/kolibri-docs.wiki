@@ -1,18 +1,18 @@
 
 
 
-First of all, thank you for your interest in contributing to our user documentation!
-Your contribution is important to us. Kolibri's mission and vision thrive to continue reaching people from all parts of the world, providing access to educational resources, and with your contribution, we make this possible.
-Our user documentation is hosted in the `Kolibri-docs repository <https://github.com/learningequality/kolibri-docs/>`_ on Github. Also, you are always welcomed to contribute to our `Kolibri studio <https://github.com/learningequality/studio-docs/>`_ and `developer documentation <https://github.com/learningequality/kolibri/>`_ .
+First of all, thank you for your interest in collaborating to our user documentation, your contribution is important to us. 
+Kolibri's mission and vision thrive to continue reaching people from all parts of the world, providing access to educational resources, and with your contribution, we make this possible.
+Kolibri user documentation is hosted in the `kolibri-docs repository <https://github.com/learningequality/kolibri-docs/>`_ on Github. Also, you are always welcome to contribute to our `Kolibri Studio docs <https://github.com/learningequality/studio-docs/>`_ and `developer documentation <https://github.com/learningequality/kolibri/>`_.
 
 
-The following set of instructions will set you up to start contributing to our docs today!
+Use the following set of instructions to set up to start contributing to our docs today!
 
 ===============
 Getting started
 ===============
 
-You need to configure a few things before start off contributing to our user docs:
+You need to configure a few things before starting to contribute to our user docs:
 
 
 Sign up and configure your GitHub account
@@ -40,8 +40,8 @@ Git installs are different from system to system. Depending on your operating sy
 
   **Note**: You can double-check if git installation was successfully running the command ``git version`` in a terminal.
 
-Configure an SSH key
----------------------
+Configure a SSH key
+-------------------
                         
 Great! You have installed Git on your computer. Now, it is time to set a secure login that will sync your Git and GitHub accesses to Kolibri public repositories. This secure login will allow you to commit and push your changes to your working branch without having to authenticate yourself over and over. 
 
@@ -80,7 +80,7 @@ To gain access, you have to configure an SSH key. Similar to the Git installatio
 
 #. Click **New SSH Key** . Copy and Paste the SSH key from the Terminal and save changes.
    
-   .. image :: https://user-images.githubusercontent.com/66841569/108917917-80eb9d80-75fe-11eb-8746-4a87b35b4445.png
+   .. image :: https://github.com/radinamatic/tcworld-india-2020/blob/4a88edc03caf2e89b87b36c336f6e862c7c0712a/stylesheets/ssh.png
 
 Fork kolibri-docs repository
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
